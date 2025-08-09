@@ -1,0 +1,7 @@
+{
+  "name": "ConnectSphere Admin & User App",
+  "description": "A feature-rich dating application with user profiles, swiping, likes, a map view, and a comprehensive admin panel for managing users and requests. It includes features like premium upgrades and age verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
